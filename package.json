@@ -1,0 +1,29 @@
+{
+  "name": "surface-relief-pass",
+  "version": "1.0.0",
+  "description": "Reversible Three.js detail pass enforcing triangle and VRAM budgets with pre-decode GLB validation.",
+  "type": "module",
+  "license": "MIT",
+  "main": "detail-pass.mjs",
+  "exports": {
+    ".": "./detail-pass.mjs",
+    "./geometry": "./geometry/relief.mjs",
+    "./surfaces": "./surfaces/surfaces.mjs",
+    "./glaze": "./glaze/glaze.mjs",
+    "./bench/file": "./bench/file.mjs",
+    "./bench/recipe": "./bench/recipe.mjs",
+    "./detail": "./detail/detail.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs geometry/test.mjs surfaces/test.mjs glaze/test.mjs bench/test.mjs detail/test.mjs"
+  },
+  "peerDependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "three": "0.180.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
